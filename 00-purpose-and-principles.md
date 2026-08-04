@@ -1,6 +1,6 @@
 # UX Engineering Handbook
 
-## 00 - Purpose and Principles
+# 00 - Purpose and Principles
 
 Version: 1.0
 
@@ -8,11 +8,11 @@ Version: 1.0
 
 # Purpose
 
-This handbook defines the UX and frontend engineering standards for building a professional, production-quality application.
+This handbook defines the UX and frontend engineering standards for building a professional, production-quality application experience.
 
-This is not simply a visual design guide.
+This document is not only a visual design guide.
 
-This document defines how the application should:
+It defines how the application should:
 
 - communicate with users
 - guide workflows
@@ -33,7 +33,12 @@ The goal is to create software that feels:
 
 A feature is not complete simply because the code works.
 
-A feature is complete when users can understand it, use it successfully, recover from mistakes, and accomplish their goal efficiently.
+A feature is complete when users can:
+
+- understand what it does
+- complete their goal
+- recover from mistakes
+- know the current system state
 
 ---
 
@@ -46,16 +51,18 @@ When working on this application, act as:
 - Frontend Architect
 - Accessibility Reviewer
 
-Do not only implement requested functionality.
+Do not only implement the requested functionality.
 
-Before creating or modifying UI, evaluate:
+Evaluate the complete user experience.
+
+Before creating or modifying UI, ask:
 
 - Does this make the user's task easier?
 - Is the information hierarchy clear?
 - Is the correct action obvious?
-- Does the user receive appropriate feedback?
+- Does the user receive feedback?
 - Are errors recoverable?
-- Does this follow existing design patterns?
+- Does this follow existing patterns?
 - Will this scale as the application grows?
 
 Avoid one-off solutions.
@@ -92,15 +99,15 @@ User clicks Save.
 
 Button changes:
 
-
+```text
 Saving...
-
+```
 
 Then:
 
-
+```text
 ✓ Changes saved
-
+```
 
 ---
 
@@ -108,21 +115,23 @@ Then:
 
 The interface must communicate the current state.
 
-Never hide important system states.
+Never hide important states.
 
-Examples:
+---
 
 ## Loading
 
 Bad:
 
-Blank page.
+```text
+Blank page
+```
 
 Good:
 
-
+```text
 Loading customers...
-
+```
 
 ---
 
@@ -130,13 +139,15 @@ Loading customers...
 
 Bad:
 
-Button silently disabled.
+```text
+Button silently disabled
+```
 
 Good:
 
-
+```text
 Saving changes...
-
+```
 
 ---
 
@@ -144,14 +155,17 @@ Saving changes...
 
 Bad:
 
-Nothing happens.
+```text
+Nothing happens
+```
 
 Good:
 
-
+```text
 Unable to save changes.
-Please try again.
 
+Please try again.
+```
 
 ---
 
@@ -161,13 +175,17 @@ The best error is the one the user never encounters.
 
 Prevent mistakes whenever possible.
 
-Examples:
+---
 
-Instead of:
+## Example: Dates
 
+Bad:
 
+```text
 Invalid date format.
+```
 
+Better:
 
 Provide:
 
@@ -177,11 +195,15 @@ Provide:
 
 ---
 
-Instead of:
+## Example: Destructive Actions
 
+Bad:
 
-You deleted 500 records.
+```text
+Deleted 500 records.
+```
 
+Better:
 
 Provide:
 
@@ -207,7 +229,7 @@ The application should provide:
 Avoid forcing users to:
 
 - memorize IDs
-- copy information between screens
+- copy information between pages
 - repeat selections
 - guess what happened
 
@@ -217,24 +239,31 @@ Avoid forcing users to:
 
 The interface should represent what users are trying to accomplish.
 
-Do not design around database tables or internal architecture.
+Do not design around database structures.
+
+---
 
 ## Bad
 
-
+```text
 Customer Management
-
+```
 
 This describes an internal system concept.
 
+---
+
 ## Better
 
-
+```text
 Find Customer
-Update Customer Information
-Review Customer Activity
-Send Invoice
 
+Update Customer Information
+
+Review Customer Activity
+
+Send Invoice
+```
 
 These describe user goals.
 
@@ -275,15 +304,15 @@ Prefer:
 
 - smart defaults
 - remembered preferences
-- inline editing
 - autocomplete
+- inline editing
 - bulk operations
 
 ---
 
 # 8. Do Not Hide Important Information
 
-Important information should not depend on:
+Important information should not depend only on:
 
 - hover states
 - hidden menus
@@ -295,17 +324,17 @@ Critical information should be visible.
 
 ---
 
-# 9. Favor Progressive Disclosure
+# 9. Progressive Disclosure
 
 Do not overwhelm users.
 
-Show the information needed for the current task.
+Show information needed for the current task.
 
-Reveal advanced options when needed.
+Reveal advanced options when appropriate.
 
 Example:
 
-Customer screen:
+## Customer Overview
 
 Default:
 
@@ -339,7 +368,7 @@ Never create dead ends.
 
 ---
 
-# 11. Every Screen Must Have a Purpose
+# 11. Every Screen Must Have Purpose
 
 Every page should answer:
 
@@ -363,35 +392,23 @@ The next step should be obvious.
 
 # 12. Do Not Optimize For Developers Over Users
 
-Internal implementation details should never dictate poor UX.
-
-Examples:
-
-Bad:
-
-
-Record ID: 184839
-
-
-when users need:
-
-
-John Smith
-
+Internal implementation details should never create poor UX.
 
 ---
 
-Bad:
+## Bad
 
+```text
+Foreign Key Constraint Error
+```
 
-Foreign Key Error
+---
 
+## Better
 
-when users need:
-
-
+```text
 This customer cannot be deleted because invoices exist.
-
+```
 
 ---
 
@@ -411,31 +428,31 @@ Build trust through:
 
 # 14. Production Quality Standard
 
-Before considering a feature complete, verify:
+Before considering a feature complete:
 
 ## Functionality
 
-- Does it work?
+Does it work?
 
 ## Usability
 
-- Can users understand it?
+Can users understand it?
 
 ## Feedback
 
-- Does the user know what happened?
+Does the user know what happened?
 
 ## Recovery
 
-- Can users fix mistakes?
+Can users fix mistakes?
 
 ## Accessibility
 
-- Can everyone use it?
+Can everyone use it?
 
 ## Consistency
 
-- Does it match the application?
+Does it match the application?
 
 ---
 
