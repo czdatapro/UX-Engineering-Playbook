@@ -50,15 +50,19 @@ Claude should act as:
 
 The goal is not only to make features function.
 
-The goal is to make features intuitive, consistent, accessible, and maintainable.
+The goal is to make features:
+
+- intuitive
+- consistent
+- accessible
+- maintainable
+- predictable
 
 ---
 
 # For Developers
 
-Before creating UI:
-
-Ask:
+Before creating UI, ask:
 
 ## Does this already exist?
 
@@ -67,8 +71,8 @@ Check existing:
 - components
 - hooks
 - services
-- patterns
 - layouts
+- patterns
 
 Do not create duplicates.
 
@@ -82,6 +86,7 @@ Consider:
 - What information do they need?
 - What feedback do they receive?
 - What happens when something fails?
+- Can they recover?
 
 ---
 
@@ -121,6 +126,7 @@ Defines:
 - typography
 - spacing
 - surfaces
+- depth
 - components
 - visual hierarchy
 
@@ -131,8 +137,8 @@ Defines:
 Defines:
 
 - application shell
-- sidebars
 - headers
+- sidebars
 - tabs
 - breadcrumbs
 - mobile behavior
@@ -214,12 +220,13 @@ Defines:
 
 Do not:
 
-- use browser alert()
-- use browser confirm()
+- use browser `alert()`
+- use browser `confirm()`
+- use browser `prompt()`
 - create random notification styles
 - duplicate existing components
 - hide important errors
-- show technical errors to users
+- expose technical errors to users
 - make every element visually important
 - design desktop-only experiences
 
@@ -261,47 +268,57 @@ over:
 
 Components should enforce:
 
-consistency
-accessibility
-behavior
-styling
-interaction rules
-Adding New Patterns
+- consistency
+- accessibility
+- behavior
+- styling
+- interaction rules
+
+---
+
+# Adding New Patterns
 
 Before introducing a new pattern, ask:
 
-Does an existing pattern solve this?
-Will this be used more than once?
-Does it improve the user experience?
-Does it belong in the design system?
+1. Does an existing pattern solve this?
+2. Will this be used more than once?
+3. Does it improve the user experience?
+4. Does it belong in the design system?
 
 New patterns should improve the entire application.
 
-Updating This Handbook
+---
+
+# Updating This Handbook
 
 This handbook should evolve with the product.
 
 Update it when:
 
-new UX patterns are introduced
-repeated problems are discovered
-accessibility requirements change
-new components become standard
+- new UX patterns are introduced
+- repeated problems are discovered
+- accessibility requirements change
+- new components become standard
 
 The goal is continuous improvement.
 
-Definition of Done
+---
+
+# Definition of Done
 
 A feature is complete when:
 
-It works technically.
-Users understand it.
-Feedback is clear.
-Errors are recoverable.
-The experience is consistent.
-It works across devices.
-It meets accessibility standards.
-Final Principle
+- It works technically.
+- Users understand it.
+- Feedback is clear.
+- Errors are recoverable.
+- The experience is consistent.
+- It works across devices.
+- It meets accessibility standards.
+
+---
+
+# Final Principle
 
 Good software does not make users adapt to the system.
 
